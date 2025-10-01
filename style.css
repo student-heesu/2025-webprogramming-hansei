@@ -1,0 +1,30 @@
+
+p {
+    color: #383e4e;
+    font-size: 80pt;
+}
+h2 {
+    color: #800080;
+    font-size: 40pt;
+}
+
+#aricle-content {
+    color: #ff0000;
+    font-size: 60pt;
+    /* margin-left: 200px; */
+    margin : 0px 200px 100px 20px;
+    padding-left : 100px;
+    /* border-width : 20px;
+    border-style: solid;
+    border-color: #0000ff;   */
+    border:20px solid #0000ff;
+    border-radius: 20px;
+}
+
+.highlight {
+    background-color: yellow;
+}
+
+#about h2 {
+    background-color : lightblue;
+}
